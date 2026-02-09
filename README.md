@@ -2,8 +2,8 @@
 <h1 align="center">Hi 🥳  , I'm Sedat</h1>
 
 <p align="center"></p>
-<h5 align="center"> 💻  Software Development Engineer   ⌨️ </h5>
-
+<h4 align="center"> 💻  Software Development Engineer   ⌨️ </h4>
+<h5 align="center"> BSc in Computer Engineering </h5>
 
 
 <br>
